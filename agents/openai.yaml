@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenClaw Docs"
+  short_description: "Current official OpenClaw guidance"
+  default_prompt: "Use $openclaw-docs to answer this OpenClaw question from current official sources."
